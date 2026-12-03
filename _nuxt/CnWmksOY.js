@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{A as e,V as t,j as n}from"#entry";function r(r,i=.3){let a=t(!1),o;return n(()=>{r.value&&(o=new IntersectionObserver(([e])=>{e?.isIntersecting&&(a.value=!0,o?.disconnect())},{threshold:i}),o.observe(r.value))}),e(()=>o?.disconnect()),a}export{r as t};
