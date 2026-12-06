@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{C as e,E as t,M as n,P as r,T as i,a,b as o,u as s}from"#entry";import{a as c,i as l,n as u,t as d}from"./_hFlSE4q.js";var f={class:`layout`},p={class:`main`},m=c(t({__name:`default`,setup(t){let c=a();return s(()=>({htmlAttrs:{lang:c.value.htmlAttrs.lang},link:c.value.link,meta:c.value.meta})),(t,a)=>(n(),e(`div`,f,[i(l),o(`main`,p,[r(t.$slots,`default`,{},void 0,!0)]),i(u),i(d)]))}}),[[`__scopeId`,`data-v-cc8e7c33`]]);export{m as default};
